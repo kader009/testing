@@ -1,0 +1,10 @@
+h1 {
+    color: dodgerblue;
+    font-size: 2em;
+}
+
+p {
+    color: darkslategray;
+    font-size: 1.2em;
+    text-transform: capitalize;
+}
